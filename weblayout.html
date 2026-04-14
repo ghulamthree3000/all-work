@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Website</title>
+
+<style>
+
+body{
+    margin:20px;
+    background:linen;
+    line-height:1.5;
+}
+
+/* HEADER */
+
+.header{
+    background:black;
+    border-radius:80px;
+    text-align:center;
+    background-image:linear-gradient(to left,red,yellow,black);
+    color:black;
+    padding:10px 14px;
+}
+
+.header h1{
+    margin:0;
+    font-size:60px;
+}
+
+/* NAVBAR */
+
+.navbar{
+    position:sticky;
+    top:0;
+    z-index:10;
+}
+
+.navbar ul{
+    list-style:none;
+    margin:0;
+    padding:0;
+    text-align:center;
+}
+
+.navbar li{
+    display:inline-block;
+}
+
+.navbar a{
+    text-decoration:none;
+    padding:12px 18px;
+    display:inline-block;
+    color:black;
+    font-weight:bold;
+}
+
+.navbar a:hover{
+    background:black;
+    border-radius:90px;
+    color:beige;
+}
+
+/* CONTAINER */
+
+.container{
+    width:90%;
+    max-width:1050px;
+    margin:18px auto;
+}
+
+/* MAIN CONTENT */
+
+.contant{
+    float:left;
+    width:70%;
+    background:lightsalmon;
+    padding:15px;
+    border:1px solid black;
+    border-radius:10px;
+    min-height:420px;
+}
+
+/* POSTS */
+
+.post{
+    border:1px solid black;
+    padding:15px;
+    border-radius:10px;
+    margin-bottom:12px;
+    background:bisque;
+}
+
+.post h2{
+    margin:0 0 8px 0;
+}
+
+/* SIDEBAR */
+
+.sidebar{
+    float:right;
+    width:25%;
+}
+
+.widget{
+    border:1px solid black;
+    padding:15px;
+    border-radius:10px;
+    margin-bottom:12px;
+    background:bisque;
+}
+
+.widget li{
+    list-style:none;
+}
+
+/* CLEAR FIX */
+
+.clearfix{
+    clear:both;
+}
+
+/* TOP BUTTON */
+
+.topBtn{
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    background:black;
+    color:white;
+    padding:12px 14px;
+    border-radius:7px;
+    text-decoration:none;
+    font-size:15px;
+}
+
+.topBtn:hover{
+    background:yellow;
+    color:black;
+    font-size:18px;
+}
+
+/* FOOTER */
+
+.footer{
+    background:black;
+    color:white;
+    padding:15px;
+    text-align:center;
+    margin-top:18px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div id="top">
+
+<header class="header">
+<h1>MY WEBSITE</h1>
+</header>
+
+<nav class="navbar">
+<ul>
+<li><a href="#">HOME</a></li>
+<li><a href="#posts">POSTS</a></li>
+<li><a href="#side">SIDEBAR</a></li>
+<li><a href="#footer">FOOTER</a></li>
+</ul>
+</nav>
+
+<div class="container">
+
+<main class="contant" id="posts">
+
+<div class="post">
+<h2>POST TITLE 1</h2>
+<p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+</div>
+
+<div class="post">
+<h2>POST TITLE 2</h2>
+<p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+</div>
+
+<div class="post">
+<h2>POST TITLE 3</h2>
+<p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+</div>
+
+</main>
+
+<aside class="sidebar" id="side">
+
+<div class="widget">
+<h3>ABOUT</h3>
+<p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+</div>
+
+<div class="widget">
+<h3>CATEGORIES</h3>
+<ul>
+<li>HTML</li>
+<li>CSS</li>
+<li>PROJECT</li>
+</ul>
+</div>
+
+<div class="widget">
+<h3>CONTACT</h3>
+<p>example@gmail.com</p>
+</div>
+
+</aside>
+
+<div class="clearfix"></div>
+
+</div>
+
+<footer class="footer" id="footer">
+© 2026 - FOOTER AREA
+</footer>
+
+<a href="#top" class="topBtn">↑ TOP</a>
+
+</div>
+
+</body>
+</html>

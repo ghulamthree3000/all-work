@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        h1{
+            margin-bottom: 10px;
+            /* space below heading */
+        }
+        .note {
+            opacity: 0.9;
+            /* slight transparent text */
+            margin-bottom: 25px;
+        }
+        .section{
+            margin: 30px 0;
+            /* space between section */
+            padding: 20px;
+            /* inner space */
+            background: teal;
+            /* glassy background */
+            border-radius: 12px;
+            /* rounded corners */
+        }
+        .box {
+            width: 110px;
+            /* box height */
+            height: 110px;
+            border-radius: 16px;
+            /* rounded corners */
+            display: grid;
+            /* helps center content */
+            place-items: center;
+            /* center content */
+            font-weight: bold;
+            /* bold label */
+            user-select: none;
+            /* prevent selecting text */
+        
+        }
+        .transition-box{
+            background: #22c55e;
+            /* green background */
+            transition: transform 0.8s ease;
+            /* animation trasform in 0.6s */
+            border-radius: 0.6s ease;
+            /* animate border-radius */
+        }
+        .transition-box:hover{
+            transform: translatex(1500px) rotate(8deg) scale(1.08);
+            /* move, rotate, scale */
+            background: #e41805;
+            /* change color on hover */
+            border-radius: 50%;
+            /* become circle */
+        }
+        /* section 2 css */
+        /* we dine the animation steps here  */
+        @keyframes bounce{
+            0% {transform: translateY(0); }
+            50% {transform: translateY(-35px); }
+            100% {transform: translateY(0); }
+        }
+        .bounce-box {
+            background: #f59e0b;
+            animation: bounce 1s ease-in-out infinite;
+        }
+        @keyframes pulse{
+            0%, 100& { transform: translateY(0); opacity: 0.4; }
+            50% { transform: translateY(-12px); opacity: 1; }
+        }
+        .dots {
+            display: flex;
+            gap: 10px;
+            align-items: center;
+        }
+
+        .dot {
+            width: 20px;
+            height: 20px;
+            border-radius: 50%;
+            background: blue;
+            animation: pulse 0.7s ease-in-out infinite;
+        }
+    </style>
+</head>
+<body>
+    <h1>CSS animations (basic → intermediate)</h1>
+    <p class="note">
+        goal: Learn <b>transition</b>, <b>@keyframes</b>, and real example likes loaders with easy explanation
+    </p>
+   <!-- section 1 -->
+    <div class="section">
+        <h2>1) transition (runs on hover)</h2>
+        <p>hover the green box: it moves + rotates + changes color smoothly.</p>
+
+        <div class="box transition-box">hover</div>
+    </div>
+
+    <!-- SECTION 2  -->
+     <DIV class="section">
+        <h2>2) keyframes animation (auto-running)</h2>
+        <p>this one bounces automatically using <code>@keyframes</code></p>
+        <div class="row">
+            <div class="box bounce-box">bounce</div>
+        </div>
+     </DIV>
+
+     <!-- section 3  -->
+      <div class="section">
+        <h2>6) staggered dots (delay trick)</h2>
+        <p>each dot starts a little late , so it looks like a wave.</p>
+        <div class="dots">
+            <div class="dots"></div>
+            <div class="dot"></div>
+            <div class="dot"></div>
+            <div class="dot"></div>
+        </div>
+        <span>Typing...</span>
+      </div>
+     </div>
+</body>
+</html>

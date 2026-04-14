@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <style>
+        .box{
+            position: relative;
+            width: 500px;
+            padding: 30px;
+}
+.box img{
+    width: 100;
+    display: block;
+    margin: auto;
+}
+.playbtn{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    border: dotted black;
+    transform: translate(-50%, -50%);
+    background: rgba(0, 0, 0, 0.1);
+    color: beige;
+    width: 80px;
+    height: 80px;
+    font-size: 40px;
+    text-align: center;
+    line-height: 80px;
+    border-radius: 50%;
+    cursor: pointer;
+    z-index: 2;
+}
+.playbtn:hover{
+    background: red;
+}
+.stickybar{
+    position: sticky;
+    top: 0;
+    background-image: linear-gradient(to left, red, blue);
+    height: 29px;
+    padding: 10px;
+    text-align: center;
+    font-weight: bold;
+}
+.fixedbtn{
+    position: fixed;
+    background: limegreen;
+    bottom: 20px;
+    right: 20px;
+    color: darkblue;
+    padding: 15px;
+    border-radius: 15px;
+    cursor: pointer;
+}
+</style>
+</head>
+<body>
+    <div class="stickybar">
+            <h1 style="text-align: center; color: white; font-size: 18px;">I am Sticky bar (Scroll)</h1>
+        <h2>Image (Absolute position)</h2>
+        <div class="box">
+            <img src="https://picsum.photos/300/500" alt="">
+        <div class="playbtn">▶</div>    
+        </div>
+            <p>
+                Lorem ipsum dolor sit amet consectetur.
+            </p> 
+            <div class="fixedbtn">
+            fixed position
+
+
+    </div>
+
+
+</body>
+</html>

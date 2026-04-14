@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+     *{
+          box-sizing: border-box;
+     }
+     .container{
+          width: 92%;
+          max-width: 1100px;
+          margin: 18px auto;
+
+     }
+     .body{
+          margin: 0;
+          background: lightgreen;
+          font-family: monospace;
+     }
+     .header{
+          background: black;
+          color: white;
+          padding: 18px 15px;
+          text-align: center;
+     }
+     .cotainer{
+          width: 92%;
+          max-width: 1100px;
+          margin: 18px auto;
+     }
+     
+     .intro{
+          background: darkslategray;
+          color: white;
+          border: 1px solid white;
+          border-radius: 8px;
+          padding: 14px;
+          margin-bottom: 14px;
+     }
+     .header{
+          background: linear-gradient(to right, yellow, lig);
+          color: white;
+          text-align: center;
+     }
+      .gallery{
+          font-size: 0px;    
+     }
+     .thumb{
+      display: inline-block;
+      width: 23%;
+      margin: 1%;
+      background: linear-gradient(to left, green, burlywood, yellow );
+      border: 2px solid black;
+      border-radius: 8px;
+      overflow: hidden;
+      vertical-align: top;
+      transition: translate 0.2s ease, box-shadow 0.2s ease;
+      font-size: 20px;
+     }
+     .thumb img{
+          width: 100%;
+          display: block;
+     }
+     .thumb .cap{
+          font-size: 14px;
+          color: rgb(168, 77, 77 green, blue);
+          padding: 10px 12px ;
+     }
+     .thumb:hover{
+          transform: translate(-6px);
+          box-shadow: 0 10px 22px rgba(0, 0, 0, 0.9);
+          border-color: paleturquoise;          
+     }
+     .thumb:hover .cap{
+          color: black;
+          font-weight: bolder;
+          font-size: 15px
+     }
+     .footer{
+          padding: 15px;
+          color: white;
+          background: black;
+          text-align: center;
+     }
+     @media (max-width: 900px){
+          .thumb{width: 48%;}
+     }
+     @media (max-width: 650px){
+          .thumb{width: 48%;}
+          
+     }
+     @media (max-width: 420px){
+          .thumb{width: 98%;}
+     }
+     
+
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>My Gallery Page</h1>
+        <p>Lorem ipsum dolor, sit amet consectetur adipisicing.</p>
+    </div>
+    <div class="container">
+        <div class="intro">
+            <b>Lorem ipsum dolor sit amet consectetur adipisicing elit. Porro, dicta?</b>
+          </div>
+            <div class="gallery">
+                <div class="thumb">
+                    <img src="https://picsum.photos/200/300" alt="img is not found">
+                    <div class="cap">Nature 1 </div>
+               </div>   
+                    <div class="thumb">
+                    <img src="https://picsum.photos/200/300?radom=12" alt="img is not found">
+                    <div class="cap">Nature 2 </div>
+                         </div>
+               <div class="thumb">
+                    <img src="https://picsum.photos/200/300?radom=13" alt="img is not found">
+                    <div class="cap">Nature 3 </div>
+                    </div>
+               <div class="thumb">
+                    <img src="https://picsum.photos/200/300?radom=14" alt="img is not found">
+                    <div class="cap">Nature 4 </div>
+               </div>
+               <div class="thumb">
+                    <img src="https://picsum.photos/200/300?radom=15" alt="img is not found">
+                    <div class="cap">Nature 5 </div>
+               </div>
+
+               <div class="thumb">
+                    <img src="https://picsum.photos/200/300?radom=16" alt="img is not found">
+                    <div class="cap">Nature 6 </div>
+               </div>
+               <div class="thumb">
+                    <img src="https://picsum.photos/200/300?radom=17" alt="img is not found">
+                    <div class="cap">Nature 7 </div>
+               </div>
+               <div class="thumb">
+                    <img src="https://picsum.photos/200/300?radom=18" alt="img is not found">
+                    <div class="cap">Nature 8 </div>
+               </div>
+               </div>
+               <footer>@ 2026 - FOOTER AREA </footer>
+
+               
+</body>
+</html>

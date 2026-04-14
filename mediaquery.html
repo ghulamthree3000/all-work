@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* ===== RESET ===== */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+body{
+    height: 3000px;
+}
+/* ===== NAVBAR ===== */
+.navbar{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2% 5%;
+    background: #3e2723;
+    color: white;
+}
+
+.menu{
+    width: 45%;
+    display: flex;
+    justify-content: space-around;
+}
+
+.menu a{
+    color: white;
+    text-decoration: none;
+    font-size: 1em;
+}
+
+/* ===== HERO SECTION ===== */
+.hero{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 5%;
+    background: burlywood;
+}
+
+.hero-text{
+    width: 45%;
+}
+
+.hero-text h1{
+    font-size: 2.5em;
+    margin-bottom: 2%;
+}
+
+.hero-text p{
+    margin-bottom: 3%;
+}
+
+.hero-text button{
+    padding: 3% 6%;
+    border: none;
+    background: #3e2723;
+    color: white;
+    cursor: pointer;
+}
+
+.hero-image{
+    width: 45%;
+}
+
+.img-box{
+    width: 100%;
+    height: 250px;
+    background: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* ===== PRODUCTS ===== */
+.products{
+    width: 100%;
+    padding: 5%;
+    text-align: center;
+}
+
+.product-cards{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 4%;
+    flex-wrap: wrap;
+}
+
+.card{
+    width: 22%;
+    height: 120px;
+    border: 2px solid #3e2723;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    margin-bottom: 4%;
+}
+button{
+    border-radius: 5px ;
+}
+button:hover{
+    background-color: gray;
+    color: black;
+    border-radius: 10px;
+}
+/* ===== FOOTER ===== */
+.footer{
+    width: 100%;
+    padding: 2%;
+    background: #3e2723;
+    color: white;
+    text-align: center;
+}
+    </style>
+</head>
+
+<body>
+         <!-- ===== NAVBAR ===== -->
+    <header class="navbar">
+        <h2 class="logo">Coffee House</h2>
+
+        <nav class="menu">
+            <a href="#">Home</a>
+            <a href="#">Menu</a>
+            <a href="#">About</a>
+            <a href="#">Contact</a>
+        </nav>
+    </header>
+
+    <!-- ===== HERO SECTION ===== -->
+    <section class="hero">
+        <div class="hero-text">
+            <h1>Fresh Coffee Everyday</h1>
+            <p>Enjoy premium quality coffee made with love.</p>
+            <button>Order Now</button>
+        </div>
+
+        <div class="hero-image">
+            <div class="img-box">
+                <img height="370px" width="600px" src="https://png.pngtree.com/png-clipart/20231104/original/pngtree-hyper-realistic-coffee-maker-png-image_13504874.png" alt="">
+        </div>
+    </section>
+
+
+    <!-- ===== PRODUCTS ===== -->
+    <section class="products">
+        <h2>Our Specials</h2>
+
+        <div class="product-cards">
+            <div class="card">Espresso</div>
+            <div class="card">Cappuccino</div>
+            <div class="card">Latte</div>
+            <div class="card">Mocha</div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        © 2026 Coffee House
+    </footer>
+
+</body>
+</html>
